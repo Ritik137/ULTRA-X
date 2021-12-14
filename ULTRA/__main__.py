@@ -1,5 +1,6 @@
 # IDEA/MADE BY LEGENDX22
 
+import helpers.session
 import os, sys
 new_ver = os.environ.get("NEW_VERSION", False)
 def start():
@@ -153,6 +154,10 @@ import ULTRA._core
 import os
 print("UltraX is Up and Awake! ©️ TeamUltraX 2021")
 async def legend():
+  try:
+    await bot(join("UltraX_Official"))
+  except:
+    pass
   pro = await xbot.get_me()
   bot.set(bot_username=(await xbot.get_me()).username)
   legend = await bot.get_me()
